@@ -1,0 +1,42 @@
+.NAV{
+    width:300px;
+    height:100px;
+    text-align:center;
+    color:black;
+    background-color:lightblue;
+    margin: 10px;
+    padding:3px;
+}
+.HERO{
+    width:300px;
+    height:100px;
+    text-align:center;
+    color:black;
+    background-color:lightgreen;
+    margin:10px;
+    padding:3px;
+}
+.MAIN-CONTENT{
+    width:300px;
+    height: 100px;
+    text-align:center;
+    color:black;
+    background-color:palegoldenrod;
+    margin:10px;
+}
+.ASIDE{
+    width:300px;
+    height:100px;
+    text-align:center;
+    color:black;
+    background-color:lightgreen;
+    margin:10px;
+}
+.FOOTER{
+    width:300px;
+    height:100px;
+    text-align:center;
+    color:black;
+    background-color:palegoldenrod;
+    margin:10px;
+}
